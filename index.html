@@ -4,267 +4,274 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
-<meta name="google-site-verification" content="L78btOyhUxKDEd8NeEgvkfHkNK1_WmHz39LeXgQj18k">
-<title>WASIF SHAH FITNESS | Gym Management</title>
+<meta name="theme-color" content="#080808">
+<title>Pakistani Games by Wasif</title>
+<meta name="description" content="Discover and download Pakistani Android games made by Wasif Shah.">
 <style>
-:root{--bg:#0b0c0e;--panel:#15171a;--panel2:#1c1f23;--text:#f5f5f5;--muted:#a4a8ad;--gold:#d7b56d;--line:#30343a}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
-button,input,select,textarea{font:inherit}
-button{cursor:pointer}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0c0e;z-index:5}
-.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}
-.wrap{max-width:1100px;margin:auto;padding:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
-.btn{border:1px solid var(--line);background:var(--panel2);color:white;padding:10px 14px;border-radius:9px}
-.gold{background:var(--gold);color:#111;border-color:var(--gold);font-weight:bold}
-.danger{color:#ff9999}
-.muted{color:var(--muted)}.small{font-size:12px}
-.hidden{display:none!important}
-.login{max-width:430px;margin:8vh auto}
-.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
-label{font-size:12px;color:var(--muted)}
-input,select,textarea{width:100%;background:#0e1012;color:white;border:1px solid var(--line);border-radius:8px;padding:11px}
-textarea{min-height:75px}
-.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:16px}
-.stat strong{display:block;font-size:25px;margin-top:7px}
-.tabs,.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.tab.active{background:var(--gold);color:#111}
-table{width:100%;border-collapse:collapse;min-width:600px}
-th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-size:13px}
-th{color:var(--gold)}
-.tablewrap{overflow:auto}
-.pill{font-size:11px;padding:4px 8px;border-radius:20px;background:#333}
-.good{background:#163426;color:#8be0b1}
-.bad{background:#421f1f;color:#ffaaaa}
-.notice{padding:12px;background:#282315;border:1px solid #725f36;border-radius:9px;margin-bottom:14px;color:#ead7a8}
-.avatar{width:75px;height:75px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
-.profilehead{display:flex;gap:15px;align-items:center}
-hr{border-color:var(--line)}
-@media(max-width:600px){.wrap{padding:10px}.card{padding:12px}.top{padding:12px}}
-@media print{body{background:white;color:black}.top,.tabs,.no-print,button{display:none!important}.card{background:white;color:black}.muted{color:#444}th{color:black}}
+:root {
+  --bg:#080808;
+  --panel:#141414;
+  --gold:#e7b84b;
+  --gold2:#ffdc83;
+  --text:#ffffff;
+  --muted:#aaaaaa;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+header {
+  position:sticky;top:0;z-index:10;
+  background:#090909ed;
+  border-bottom:1px solid #292929;
+  backdrop-filter:blur(12px);
+}
+.nav {
+  max-width:1150px;margin:auto;padding:15px 20px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:15px;
+}
+.brand {font-size:20px;font-weight:900;color:var(--gold)}
+.brand span {color:white}
+nav {display:flex;gap:22px;flex-wrap:wrap}
+nav a {font-size:14px;color:#ddd}
+nav a:hover {color:var(--gold)}
+.hero {
+  min-height:440px;padding:85px 20px;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 10%,#61431355,transparent 60%),
+    linear-gradient(140deg,#17130b,#080808 65%);
+  border-bottom:1px solid #292929;
+}
+.hero-content {max-width:780px}
+.tag {
+  display:inline-block;padding:6px 13px;border-radius:30px;
+  border:1px solid #8d6b2b;color:var(--gold);
+  font-size:12px;letter-spacing:2px;margin-bottom:20px;
+}
+h1 {font-size:clamp(35px,7vw,65px);line-height:1.1}
+h1 span {color:var(--gold)}
+.hero p {color:#bbb;margin:20px auto;max-width:580px}
+.btn {
+  display:inline-block;background:var(--gold);color:#111;
+  padding:12px 22px;border-radius:7px;font-weight:bold;
+  border:0;cursor:pointer;transition:.2s;
+}
+.btn:hover {background:var(--gold2);transform:translateY(-2px)}
+.btn-outline {
+  background:transparent;border:1px solid var(--gold);
+  color:var(--gold);margin-left:8px;
+}
+section {max-width:1150px;margin:auto;padding:65px 20px}
+.section-title {font-size:30px;margin-bottom:8px}
+.section-title span {color:var(--gold)}
+.section-desc {color:var(--muted);margin-bottom:28px}
+.search {
+  width:100%;max-width:420px;padding:13px 15px;
+  background:#171717;border:1px solid #393939;
+  border-radius:8px;color:white;margin-bottom:25px;
+  outline:none;font-size:15px;
+}
+.search:focus {border-color:var(--gold)}
+.games {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.game-card {
+  background:var(--panel);border:1px solid #292929;
+  border-radius:13px;overflow:hidden;transition:.25s;
+}
+.game-card:hover {transform:translateY(-5px);border-color:#a77c30}
+.game-art {
+  height:190px;display:flex;align-items:center;
+  justify-content:center;text-align:center;
+  padding:20px;
+  background:
+    radial-gradient(circle at 50% 40%,#76521b88,transparent 55%),
+    linear-gradient(140deg,#292014,#101010);
+  color:var(--gold);
+  font-size:25px;font-weight:900;
+  letter-spacing:1px;
+}
+.game-art small {
+  display:block;font-size:11px;color:#eee;
+  letter-spacing:3px;margin-top:8px;
+}
+.game-info {padding:20px}
+.game-info h3 {font-size:20px;margin-bottom:7px}
+.game-info p {color:#aaa;font-size:14px;min-height:65px}
+.meta {
+  display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;
+}
+.meta span {
+  font-size:11px;background:#252525;color:#ddd;
+  padding:5px 9px;border-radius:5px;
+}
+.game-actions {display:flex;gap:9px;flex-wrap:wrap}
+.game-actions a {font-size:13px;text-align:center;flex:1}
+.game-actions .btn {padding:10px 12px}
+.empty {color:#aaa;display:none;padding:20px}
+.about-box {
+  background:linear-gradient(130deg,#1d180e,#121212);
+  border:1px solid #4e3b1d;border-radius:13px;padding:30px;
+}
+.about-box p {color:#bbb;margin-top:10px}
+.contact-links {display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+footer {
+  text-align:center;padding:28px 15px;
+  border-top:1px solid #292929;color:#888;font-size:13px;
+}
+footer strong {color:var(--gold)}
+@media(max-width:850px) {
+  .games {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px) {
+  .nav {align-items:flex-start;flex-direction:column}
+  nav {gap:15px}
+  .hero {min-height:390px;padding:65px 18px}
+  section {padding:48px 16px}
+  .games {grid-template-columns:1fr}
+  .game-art {height:175px}
+  .section-title {font-size:26px}
+}
 </style>
 </head>
 <body>
-<header class="top">
- <div><div class="brand">WASIF SHAH <span>FITNESS</span></div><div class="small muted">GYM MANAGEMENT SYSTEM</div></div>
- <button id="logoutBtn" class="btn hidden" onclick="logout()">Logout</button>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#home">PAKISTANI <span>GAMES</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<main class="wrap">
-
-<section id="setup" class="login card hidden">
- <h2>Create Admin PIN</h2>
- <div class="field"><label>New PIN (4–12 digits)</label><input id="setupPin" type="password" inputmode="numeric"></div>
- <div class="field"><label>Confirm PIN</label><input id="setupPin2" type="password" inputmode="numeric"></div>
- <button class="btn gold" onclick="createAdmin()">Create PIN</button>
-</section>
-
-<section id="login" class="login card hidden">
- <h2>Admin Login</h2>
- <div class="field"><label>Admin PIN</label><input id="loginPin" type="password" inputmode="numeric"></div>
- <button class="btn gold" onclick="adminLogin()">Login</button>
- <p id="loginError" class="small"></p>
- <button class="btn" style="width:100%;margin-top:10px" onclick="showClientLogin()">Client Portal</button>
-</section>
-
-<section id="app" class="hidden">
- <div class="notice"><b>Offline Demo:</b> Data is saved only in this browser. Download backups regularly. This is not a secure cloud database.</div>
-
- <div class="stats">
-  <div class="card stat">Total Clients<strong id="statClients">0</strong></div>
-  <div class="card stat">Active Memberships<strong id="statActive">0</strong></div>
-  <div class="card stat">Fees Collected<strong id="statCollected">Rs 0</strong></div>
-  <div class="card stat">Outstanding<strong id="statDue">Rs 0</strong></div>
- </div>
-
- <nav class="tabs">
-  <button class="btn tab active" onclick="tab('clients',this)">Clients</button>
-  <button class="btn tab" onclick="tab('register',this)">Register Client</button>
-  <button class="btn tab" onclick="tab('payments',this)">Payments</button>
-  <button class="btn tab" onclick="tab('attendance',this)">Attendance</button>
-  <button class="btn tab" onclick="tab('backup',this)">Backup</button>
- </nav>
-
- <section id="pane-clients" class="card">
-  <h2>Client Records</h2>
-  <input id="search" placeholder="Search name, phone or R.N" oninput="renderClients()">
-  <div class="tablewrap">
-   <table>
-    <thead><tr><th>R.N</th><th>Name</th><th>Plan</th><th>Expiry</th><th>Balance</th><th>Status</th><th>Actions</th></tr></thead>
-    <tbody id="clientRows"></tbody>
-   </table>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">PAKISTANI ANDROID GAMES</div>
+    <h1>PLAY LOCAL.<br><span>RULE YOUR WORLD.</span></h1>
+    <p>Discover and download games created by Wasif Shah.
+       Explore Pakistani worlds, enjoy new adventures
+       and experience original gaming projects.</p>
+    <a class="btn" href="#games">EXPLORE GAMES</a>
+    <a class="btn btn-outline" href="#about">ABOUT US</a>
   </div>
-  <p id="emptyClients" class="muted small">No clients registered.</p>
- </section>
+</section>
 
- <section id="pane-register" class="card hidden">
-  <h2 id="formTitle">Register New Client</h2>
-  <form id="clientForm" onsubmit="saveClient(event)">
-   <input type="hidden" id="editId">
-   <div class="formgrid">
-    <div class="field"><label>Full Name *</label><input id="name" required></div>
-    <div class="field"><label>Phone *</label><input id="phone" required></div>
-    <div class="field"><label>Client Private PIN *</label><input id="clientPin" required minlength="4" maxlength="12" inputmode="numeric"></div>
-    <div class="field"><label>Registration Date *</label><input id="regDate" type="date" required></div>
-    <div class="field"><label>Age</label><input id="age" type="number"></div>
-    <div class="field"><label>Gender</label><select id="gender"><option value="">Not specified</option><option>Male</option><option>Female</option></select></div>
-    <div class="field"><label>Height (cm)</label><input id="height" type="number"></div>
-    <div class="field"><label>Weight (kg)</label><input id="weight" type="number" step=".1"></div>
-    <div class="field"><label>Fitness Goal</label><select id="goal"><option>General Fitness</option><option>Muscle Building</option><option>Weight Management</option><option>Fat Loss</option><option>Strength Training</option></select></div>
-    <div class="field"><label>Membership Plan</label><select id="plan"><option>Monthly</option><option>3 Months</option><option>6 Months</option><option>Yearly</option></select></div>
-    <div class="field"><label>Membership Start *</label><input id="startDate" type="date" required></div>
-    <div class="field"><label>Membership Expiry *</label><input id="endDate" type="date" required></div>
-    <div class="field"><label>Total Fee (PKR) *</label><input id="fee" type="number" min="0" required></div>
-    <div class="field"><label>Initial Payment</label><input id="initialPaid" type="number" min="0" value="0"></div>
-    <div class="field"><label>Profile Photo</label><input id="photo" type="file" accept="image/*"></div>
-    <div class="field"><label>Emergency Contact</label><input id="emergency"></div>
-   </div>
-   <div class="field"><label>Admin Notes</label><textarea id="notes"></textarea></div>
-   <div class="actions"><button class="btn gold">Save Client</button><button type="button" class="btn" onclick="resetForm()">Clear</button></div>
-  </form>
- </section>
+<section id="games">
+  <h2 class="section-title">OUR <span>GAMES</span></h2>
+  <p class="section-desc">Android games made by Wasif Shah.</p>
 
- <section id="pane-payments" class="card hidden">
-  <h2>Record Payment</h2>
-  <form onsubmit="addPayment(event)">
-   <div class="formgrid">
-    <div class="field"><label>Client</label><select id="payClient" required></select></div>
-    <div class="field"><label>Date</label><input id="payDate" type="date" required></div>
-    <div class="field"><label>Amount (PKR)</label><input id="payAmount" type="number" min="1" required></div>
-    <div class="field"><label>Method</label><select id="payMethod"><option>Cash</option><option>Bank Transfer</option><option>JazzCash</option><option>EasyPaisa</option><option>Other</option></select></div>
-   </div>
-   <button class="btn gold">Save Payment</button>
-  </form>
-  <h3>Payment History</h3><div id="paymentList" class="tablewrap"></div>
- </section>
+  <input class="search" id="search"
+    type="search" placeholder="Search games..."
+    aria-label="Search games">
 
- <section id="pane-attendance" class="card hidden">
-  <h2>Record Attendance</h2>
-  <form onsubmit="addAttendance(event)">
-   <div class="formgrid">
-    <div class="field"><label>Client</label><select id="attClient" required></select></div>
-    <div class="field"><label>Date</label><input id="attDate" type="date" required></div>
-    <div class="field"><label>Status</label><select id="attStatus"><option>Present</option><option>Absent</option><option>Late</option></select></div>
-   </div>
-   <button class="btn gold">Save Attendance</button>
-  </form>
-  <h3>Attendance History</h3><div id="attendanceList" class="tablewrap"></div>
- </section>
+  <div class="games" id="gameList">
 
- <section id="pane-backup" class="card hidden">
-  <h2>Backup & Settings</h2>
-  <p class="muted">Download your records regularly. Restoring replaces current data.</p>
-  <div class="actions">
-   <button class="btn gold" onclick="downloadBackup()">Download JSON Backup</button>
-   <button class="btn" onclick="exportCSV()">Export CSV</button>
-   <label class="btn">Restore Backup<input type="file" accept="application/json" hidden onchange="restoreBackup(event)"></label>
+    <!-- GAME 1: Edit download links and version here -->
+    <article class="game-card" data-name="Pakhtoon Chai Simulator">
+      <div class="game-art">
+        <div>
+          PAKHTOON<br>CHAI SIMULATOR
+          <small>MADE BY WASIF SHAH</small>
+        </div>
+      </div>
+      <div class="game-info">
+        <h3>Pakhtoon Chai Simulator</h3>
+        <p>Explore a Pakistani city, run your own dhaba,
+           prepare chai and serve customers.</p>
+        <div class="meta">
+          <span>ANDROID</span>
+          <span>3D SIMULATOR</span>
+          <span>VERSION 1.0</span>
+        </div>
+        <div class="game-actions">
+          <a class="btn"
+             href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY/releases/latest/download/PAKHTOON-CHAI-SIMULATOR.apk">
+             DOWNLOAD APK
+          </a>
+          <a class="btn btn-outline"
+             href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY/releases"
+             target="_blank" rel="noopener">
+             DETAILS
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ADD MORE GAME CARDS BY COPYING THE ARTICLE ABOVE -->
+
   </div>
-  <hr>
-  <h3>Change Admin PIN</h3>
-  <input id="newAdminPin" type="password" placeholder="New PIN">
-  <button class="btn" style="margin-top:8px" onclick="changeAdminPin()">Update PIN</button>
-  <hr>
-  <button class="btn danger" onclick="clearAll()">Delete All Demo Data</button>
- </section>
+  <p class="empty" id="empty">No games found.</p>
 </section>
 
-<section id="clientLogin" class="login card hidden">
- <h2>Client Portal</h2>
- <div class="field"><label>Registration Number</label><input id="portalRn" placeholder="WSF-0001"></div>
- <div class="field"><label>Private PIN</label><input id="portalPin" type="password" inputmode="numeric"></div>
- <button class="btn gold" style="width:100%" onclick="clientLogin()">View My Profile</button>
- <p id="portalError" class="small"></p>
- <button class="btn" style="width:100%;margin-top:8px" onclick="showAdminLogin()">Back to Admin</button>
+<section id="about">
+  <h2 class="section-title">ABOUT <span>US</span></h2>
+  <div class="about-box">
+    <h3>Pakistani Games by Wasif</h3>
+    <p>Pakistani Games by Wasif is an independent gaming
+       project created by Wasif Shah. Our goal is to create
+       entertaining games inspired by Pakistani culture,
+       cities and everyday life.</p>
+    <p>Discover our games, check their versions and
+       download available Android releases.</p>
+    <p><strong>MADE BY WASIF SHAH</strong></p>
+  </div>
 </section>
 
-<section id="clientProfile" class="hidden">
- <div class="actions no-print"><h2>My Gym Profile</h2><button class="btn" onclick="portalLogout()">Logout</button></div>
- <div id="profileContent"></div>
- <button class="btn gold no-print" onclick="window.print()">Print / Save PDF</button>
+<section id="contact">
+  <h2 class="section-title">CONTACT <span>US</span></h2>
+  <p class="section-desc">For game feedback, questions and suggestions.</p>
+  <div class="contact-links">
+    <!-- Replace YOUR-USERNAME with your GitHub username -->
+    <a class="btn"
+       href="https://github.com/YOUR-USERNAME"
+       target="_blank" rel="noopener">GITHUB PROFILE</a>
+    <!-- Replace the email address below -->
+    <a class="btn btn-outline"
+       href="mailto:YOUR-EMAIL@example.com">EMAIL US</a>
+  </div>
 </section>
-
 </main>
 
+<footer>
+  © <span id="year"></span>
+  <strong>PAKISTANI GAMES BY WASIF</strong><br>
+  Made by Wasif Shah
+</footer>
+
 <script>
-const KEY='wsf_browser_demo_v2';
-let db={adminPin:null,clients:[],payments:[],attendance:[],nextRn:1};
-const $=id=>document.getElementById(id);
-const today=()=>new Date().toISOString().slice(0,10);
-const money=n=>'Rs '+Number(n||0).toLocaleString('en-PK');
-const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function load(){try{let x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&Array.isArray(x.clients))db={...db,...x}}catch(e){alert('Saved data could not be read.')}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
-function hideAll(){['setup','login','app','clientLogin','clientProfile'].forEach(x=>$(x).classList.add('hidden'))}
-function addMonths(date,n){let d=new Date(date+'T12:00:00');d.setMonth(d.getMonth()+n);return d.toISOString().slice(0,10)}
-function init(){load();$('regDate').value=today();$('startDate').value=today();$('endDate').value=addMonths(today(),1);$('payDate').value=today();$('attDate').value=today();hideAll();if(!db.adminPin)$('setup').classList.remove('hidden');else $('login').classList.remove('hidden')}
-function createAdmin(){let a=$('setupPin').value,b=$('setupPin2').value;if(!/^\d{4,12}$/.test(a)||a!==b)return alert('Enter matching PINs with 4–12 digits.');db.adminPin=a;save();hideAll();$('login').classList.remove('hidden');alert('Admin PIN created.')}
-function adminLogin(){if($('loginPin').value===db.adminPin){hideAll();$('app').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('loginError').textContent='';renderAll()}else $('loginError').textContent='Incorrect PIN.'}
-function logout(){$('logoutBtn').classList.add('hidden');$('loginPin').value='';hideAll();$('login').classList.remove('hidden')}
-function showClientLogin(){hideAll();$('clientLogin').classList.remove('hidden')}
-function showAdminLogin(){hideAll();$('login').classList.remove('hidden')}
-function tab(name,el){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');['clients','register','payments','attendance','backup'].forEach(x=>$('pane-'+x).classList.toggle('hidden',x!==name));if(name==='register'&&!$('editId').value)resetForm()}
-function resetForm(){$('clientForm').reset();$('editId').value='';$('formTitle').textContent='Register New Client';$('regDate').value=today();$('startDate').value=today();$('endDate').value=addMonths(today(),1);$('initialPaid').value=0}
-function photoData(file){return new Promise((resolve,reject)=>{if(!file)return resolve('');if(file.size>1000000)return reject(Error('Please use a photo smaller than 1 MB.'));let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
-async function saveClient(e){
- e.preventDefault();
- let id=$('editId').value,old=db.clients.find(c=>c.id===id);
- let pin=$('clientPin').value,fee=Number($('fee').value),initial=Number($('initialPaid').value);
- if(!/^\d{4,12}$/.test(pin))return alert('Client PIN must have 4–12 digits.');
- if(!old&&initial>fee)return alert('Initial payment cannot exceed total fee.');
- let photo=old?.photo||'';
- try{if($('photo').files[0])photo=await photoData($('photo').files[0])}catch(err){return alert(err.message)}
- let c={id:id||String(Date.now())+Math.random(),rn:old?.rn||'WSF-'+String(db.nextRn++).padStart(4,'0'),name:$('name').value.trim(),phone:$('phone').value.trim(),pin,regDate:$('regDate').value,age:$('age').value,gender:$('gender').value,height:$('height').value,weight:$('weight').value,goal:$('goal').value,plan:$('plan').value,startDate:$('startDate').value,endDate:$('endDate').value,fee,photo,emergency:$('emergency').value,notes:$('notes').value};
- if(old)db.clients[db.clients.findIndex(x=>x.id===id)]=c;
- else{db.clients.push(c);if(initial>0)db.payments.push({id:String(Date.now()),clientId:c.id,receipt:'WSF-R-'+Date.now(),date:c.regDate,amount:initial,method:'Cash'})}
- save();resetForm();tab('clients',document.querySelector('[onclick*="tab(\\'clients"]'));alert('Client saved. Registration Number: '+c.rn)
-}
-function paid(c){return db.payments.filter(p=>p.clientId===c.id).reduce((s,p)=>s+Number(p.amount),0)}
-function status(c){return c.startDate>today()?'Upcoming':c.endDate<today()?'Expired':'Active'}
-function renderClients(){
- let q=($('search').value||'').toLowerCase(),arr=db.clients.filter(c=>(c.name+' '+c.rn+' '+c.phone).toLowerCase().includes(q));
- $('clientRows').innerHTML=arr.map(c=>`<tr><td>${safe(c.rn)}</td><td>${safe(c.name)}<br><span class="muted small">${safe(c.phone)}</span></td><td>${safe(c.plan)}</td><td>${safe(c.endDate)}</td><td>${money(Math.max(0,c.fee-paid(c)))}</td><td><span class="pill ${status(c)==='Active'?'good':'bad'}">${status(c)}</span></td><td><button class="btn" onclick="viewAdmin('${c.id}')">View</button> <button class="btn" onclick="editClient('${c.id}')">Edit</button> <button class="btn danger" onclick="deleteClient('${c.id}')">Delete</button></td></tr>`).join('');
- $('emptyClients').classList.toggle('hidden',arr.length>0)
-}
-function renderAll(){
- $('statClients').textContent=db.clients.length;
- $('statActive').textContent=db.clients.filter(c=>status(c)==='Active').length;
- $('statCollected').textContent=money(db.payments.reduce((s,p)=>s+p.amount,0));
- $('statDue').textContent=money(db.clients.reduce((s,c)=>s+Math.max(0,c.fee-paid(c)),0));
- renderClients();
- let opts=db.clients.map(c=>`<option value="${c.id}">${safe(c.rn)} — ${safe(c.name)}</option>`).join('');
- $('payClient').innerHTML=opts;$('attClient').innerHTML=opts;
- $('paymentList').innerHTML='<table><tr><th>Receipt</th><th>Client</th><th>Date</th><th>Amount</th><th>Method</th><th></th></tr>'+db.payments.slice().reverse().map(p=>{let c=db.clients.find(x=>x.id===p.clientId);return `<tr><td>${safe(p.receipt)}</td><td>${safe(c?.name||'Deleted')}</td><td>${safe(p.date)}</td><td>${money(p.amount)}</td><td>${safe(p.method)}</td><td><button class="btn" onclick="receipt('${p.id}')">Print</button></td></tr>`}).join('')+'</table>';
- $('attendanceList').innerHTML='<table><tr><th>Client</th><th>Date</th><th>Status</th></tr>'+db.attendance.slice().reverse().map(a=>{let c=db.clients.find(x=>x.id===a.clientId);return `<tr><td>${safe(c?.name||'Deleted')}</td><td>${safe(a.date)}</td><td>${safe(a.status)}</td></tr>`}).join('')+'</table>'
-}
-function editClient(id){
- let c=db.clients.find(x=>x.id===id);if(!c)return;
- tab('register',document.querySelectorAll('.tab')[1]);$('editId').value=c.id;$('formTitle').textContent='Edit Client — '+c.rn;
- ['name','phone','clientPin','regDate','age','gender','height','weight','goal','plan','startDate','endDate','fee','emergency','notes'].forEach(k=>$(k).value=c[k]??'');
- $('initialPaid').value=0
-}
-function deleteClient(id){let c=db.clients.find(x=>x.id===id);if(!c||!confirm('Delete this client and all their history?'))return;db.clients=db.clients.filter(x=>x.id!==id);db.payments=db.payments.filter(x=>x.clientId!==id);db.attendance=db.attendance.filter(x=>x.clientId!==id);save()}
-function addPayment(e){e.preventDefault();let id=$('payClient').value,amount=Number($('payAmount').value);if(!id)return alert('Register a client first.');let p={id:String(Date.now()),clientId:id,receipt:'WSF-R-'+Date.now(),date:$('payDate').value,amount,method:$('payMethod').value};db.payments.push(p);save();e.target.reset();$('payDate').value=today();alert('Payment saved.')}
-function addAttendance(e){e.preventDefault();if(!$('attClient').value)return alert('Register a client first.');db.attendance.push({id:String(Date.now()),clientId:$('attClient').value,date:$('attDate').value,status:$('attStatus').value});save();$('attDate').value=today();alert('Attendance saved.')}
-function receipt(id){let p=db.payments.find(x=>x.id===id),c=db.clients.find(x=>x.id===p.clientId),w=window.open('','_blank');if(!w)return alert('Allow pop-ups to print receipt.');w.document.write(`<title>Receipt</title><h1>WASIF SHAH FITNESS</h1><h2>Payment Receipt</h2><p>Receipt: ${safe(p.receipt)}</p><p>Client: ${safe(c?.name)}</p><p>R.N: ${safe(c?.rn)}</p><p>Date: ${safe(p.date)}</p><h2>${money(p.amount)}</h2><p>Method: ${safe(p.method)}</p>`);w.document.close();w.print()}
-function viewAdmin(id){let c=db.clients.find(x=>x.id===id);if(!c)return;renderProfile(c);let w=window.open('','_blank');if(!w)return alert('Allow pop-ups to view profile.');w.document.write('<title>Client Profile</title>'+ $('profileContent').innerHTML);w.document.close()}
-function renderProfile(c){
- let pays=db.payments.filter(p=>p.clientId===c.id),atts=db.attendance.filter(a=>a.clientId===c.id),days=status(c)==='Expired'?0:Math.max(0,Math.ceil((new Date(c.endDate+'T23:59:59')-new Date())/86400000));
- $('profileContent').innerHTML=`<div class="card"><div class="profilehead">${c.photo?`<img class="avatar" src="${c.photo}">`:'<div class="avatar"></div>'}<div><h2>${safe(c.name)}</h2><p class="muted">${safe(c.rn)} · ${safe(c.phone)}</p><span class="pill">${status(c)}</span></div></div><hr><div class="formgrid">
- <p><b>Registration Date</b><br>${safe(c.regDate)}</p><p><b>Plan</b><br>${safe(c.plan)}</p><p><b>Start Date</b><br>${safe(c.startDate)}</p><p><b>Expiry Date</b><br>${safe(c.endDate)}</p><p><b>Remaining Days</b><br>${days}</p><p><b>Fitness Goal</b><br>${safe(c.goal)}</p><p><b>Age / Gender</b><br>${safe(c.age||'—')} / ${safe(c.gender||'—')}</p><p><b>Height / Weight</b><br>${safe(c.height||'—')} cm / ${safe(c.weight||'—')} kg</p><p><b>Total Fee</b><br>${money(c.fee)}</p><p><b>Paid</b><br>${money(paid(c))}</p><p><b>Outstanding</b><br>${money(Math.max(0,c.fee-paid(c)))}</p></div>
- <h3>Payment History</h3><table><tr><th>Receipt</th><th>Date</th><th>Amount</th><th>Method</th></tr>${pays.map(p=>`<tr><td>${safe(p.receipt)}</td><td>${safe(p.date)}</td><td>${money(p.amount)}</td><td>${safe(p.method)}</td></tr>`).join('')||'<tr><td colspan="4">No payments</td></tr>'}</table>
- <h3>Attendance History</h3><table><tr><th>Date</th><th>Status</th></tr>${atts.map(a=>`<tr><td>${safe(a.date)}</td><td>${safe(a.status)}</td></tr>`).join('')||'<tr><td colspan="2">No attendance records</td></tr>'}</table></div>`
-}
-function clientLogin(){let rn=$('portalRn').value.trim().toUpperCase(),pin=$('portalPin').value,c=db.clients.find(x=>x.rn.toUpperCase()===rn&&x.pin===pin);if(!c){$('portalError').textContent='Incorrect Registration Number or PIN.';return}hideAll();$('clientProfile').classList.remove('hidden');renderProfile(c)}
-function portalLogout(){$('portalPin').value='';showClientLogin()}
-function downloadBackup(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.href=u;a.download='wasif-fitness-backup-'+today()+'.json';a.click();URL.revokeObjectURL(u)}
-function restoreBackup(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.clients)||!Array.isArray(x.payments)||!Array.isArray(x.attendance))throw Error();if(!confirm('Replace current data with this backup?'))return;db=x;save();alert('Backup restored.')}catch(err){alert('Invalid backup file.')}};r.readAsText(f);e.target.value=''}
-function exportCSV(){let rows=[['RN','Name','Phone','Registration','Plan','Start','Expiry','Fee','Paid','Balance'],...db.clients.map(c=>[c.rn,c.name,c.phone,c.regDate,c.plan,c.startDate,c.endDate,c.fee,paid(c),Math.max(0,c.fee-paid(c))])];let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n'),a=document.createElement('a'),u=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.href=u;a.download='wsf-clients.csv';a.click();URL.revokeObjectURL(u)}
-function changeAdminPin(){let p=$('newAdminPin').value;if(!/^\d{4,12}$/.test(p))return alert('PIN must have 4–12 digits.');db.adminPin=p;save();$('newAdminPin').value='';alert('Admin PIN updated.')}
-function clearAll(){if(!confirm('Delete all records from this browser?'))return;localStorage.removeItem(KEY);location.reload()}
-init();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".game-card");
+const empty = document.getElementById("empty");
+
+search.addEventListener("input", function() {
+  const term = this.value.toLowerCase();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const match = card.dataset.name.toLowerCase().includes(term);
+    card.style.display = match ? "" : "none";
+    if (match) visible++;
+  });
+
+  empty.style.display = visible ? "none" : "block";
+});
 </script>
+
 </body>
 </html>
